@@ -1,15 +1,15 @@
 # Pandora wiki
 
-Ova wiki dokumentira projekt **Pandora - kucni sigurnosni sustav**. Sadrzaj je inicijalno slozen prema stvarnom stanju repozitorija, povijesti commitova, granama, pull requestovima i otvorenim temama razvoja.
+Ova wiki dokumentira projekt **Pandora - kucni sigurnosni sustav**.
 
-Stanje dokumentacije je uskladeno sa sadrzajem repozitorija na dan **20. 4. 2026.**
+Stanje dokumentacije je usklađeno sa sadržajem repozitorija na dan **20. 4. 2026.**
 
-## Sto je Pandora
+## Što je Pandora
 
 Pandora je aplikacijski sustav za nadzor i upravljanje kucnom sigurnosti kroz tri glavna sloja:
 
 - **web aplikacija** za pregled stanja sustava, kamera, alarma i senzora
-- **mobilna aplikacija** za mobilni pristup dashboardu i kljucnim ekranima
+- **mobilna aplikacija** za mobilni pristup dashboardu i ključnim ekranima
 - **backend API** za autentikaciju, poslovnu logiku i pristup podacima
 
 Trenutna implementacija kombinira **trajnu pohranu korisnika u PostgreSQL-u** i **mock podatke** za dio domena koje jos nisu spojene na stvarni IoT sloj.
@@ -17,17 +17,17 @@ Trenutna implementacija kombinira **trajnu pohranu korisnika u PostgreSQL-u** i 
 ## Trenutno implementirano
 
 - registracija i prijava korisnika na webu i mobilnoj aplikaciji
-- zasticene rute i osnovni auth flow
+- zaštićene rute i osnovni auth flow
 - dashboard s pregledom sustava
 - popis kamera, detalj kamere i CRUD upravljanje kamerama na webu
-- popis alarma, oznacavanje procitanog i simulacija novih alarma
+- popis alarma, označavanje pročitanog i simulacija novih alarma
 - real-time notifikacije preko pollinga i toast obavijesti
 - profil korisnika na webu i mobilnoj aplikaciji
 - web prikaz IoT senzora s filtriranjem i redizajniranim suceljem
 - mobilni osnovni layout, dashboard te ekran popisa i detalja kamera
 - WBS i PERT dokumenti u `docs/`
 
-## Sto jos nije dovrseno
+## Što jos nije dovršeno
 
 - backend ingest za stvarne IoT senzore i uredaje
 - trajna pohrana alarma, kamera i dogadaja u bazi
