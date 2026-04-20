@@ -3,7 +3,6 @@
 - [Home](Home)
 - [Arhitektura sustava](Arhitektura-sustava)
 - [Zahtjevi projekta](Zahtjevi-projekta)
-- [Uloge i zaduzenja](Uloge-i-zaduzenja)
 - [Procesi i operativne procedure](Procesi-i-operativne-procedure)
 - [Kompleksni dijelovi koda](Kompleksni-dijelovi-koda)
 - [Razrijeseni problemi](Razrijeseni-problemi)
