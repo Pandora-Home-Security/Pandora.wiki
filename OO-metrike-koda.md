@@ -1,6 +1,6 @@
 # OO metrike koda
 
-> Vježba 8 — analiza metrika koda, usporedba s uvriježenim vrijednostima i zaključci.
+
 
 ## Cilj i metoda
 
