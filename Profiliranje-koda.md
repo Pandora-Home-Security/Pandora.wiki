@@ -1,6 +1,6 @@
 # Profiliranje koda
 
-> Vježba 6 — analiza (dijela) programskog koda, zaključci i pokušaj poboljšanja.
+
 
 ## Cilj
 
