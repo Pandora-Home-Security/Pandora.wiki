@@ -1,6 +1,6 @@
 # Arhitektonski obrasci
 
-> Vježba 7 — koji softverski obrasci najviše odgovaraju projektu i koji su već prisutni u kodu.
+
 
 ## Pregled
 
